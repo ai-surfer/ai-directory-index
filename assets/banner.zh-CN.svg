@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="用 SKILL.md 让 AI 把你的网站提交到 2,145 个目录" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue','PingFang SC','Hiragino Sans','Noto Sans CJK JP','Microsoft YaHei',Arial,sans-serif">
+<title>用 SKILL.md 让 AI 把你的网站提交到 2,145 个目录</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0B1220"/>
+<stop offset="1" stop-color="#152038"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="420" fill="url(#bg)"/>
+<rect width="1200" height="6" fill="#3DDC97"/>
+<rect x="868" y="72" width="260" height="276" rx="14" fill="#121B31" stroke="#27324F"/>
+<circle cx="900" cy="118" r="10" fill="#3DDC97"/><path d="M894 118 l4 4 l8 -8" fill="none" stroke="#0B1220" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="924" y="110" width="150" height="16" rx="8" fill="#3DDC97" opacity="0.9"/><circle cx="900" cy="164" r="10" fill="#26324F"/><rect x="924" y="156" width="172" height="16" rx="8" fill="#26324F" opacity="1"/><circle cx="900" cy="210" r="10" fill="#26324F"/><rect x="924" y="202" width="126" height="16" rx="8" fill="#26324F" opacity="1"/><circle cx="900" cy="256" r="10" fill="#26324F"/><rect x="924" y="248" width="164" height="16" rx="8" fill="#26324F" opacity="1"/><circle cx="900" cy="302" r="10" fill="#26324F"/><rect x="924" y="294" width="138" height="16" rx="8" fill="#26324F" opacity="1"/>
+<path d="M0 -11 Q0 0 11 0 Q0 0 0 11 Q0 0 -11 0 Q0 0 0 -11 Z" transform="translate(1104 96)" fill="#3DDC97"/>
+<text x="72" y="96" font-size="18" fill="#7E8FB8" font-weight="600" letter-spacing="3">AI 提交技能</text>
+<text x="72" y="170" font-size="46" fill="#FFFFFF" font-weight="700">让 AI 替你提交网站</text>
+<text x="72" y="230" font-size="46" fill="#3DDC97" font-weight="700">到 2,145 个目录</text>
+<text x="72" y="284" font-size="20" fill="#BAC5DE">把 SKILL.md 交给你的代理：它读取最新规则、挑选免费档、</text>
+<text x="72" y="314" font-size="20" fill="#BAC5DE">填写表单，并在登录、验证码和付款处停下。</text>
+<rect x="72" y="344" width="190" height="46" rx="10" fill="#3DDC97"/>
+<text x="94" y="375" font-size="22" fill="#0B1220" font-weight="700">SKILL.md</text>
+<path d="M204 367 H236 M227 359 L236 367 L227 375" fill="none" stroke="#0B1220" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="282" y="375" font-size="18" fill="#7E8FB8">就在本仓库</text>
+</svg>

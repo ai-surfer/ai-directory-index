@@ -1,4 +1,10 @@
+![Let AI submit your site to 2,145 directories with SKILL.md](assets/banner.en.svg)
+
 # AI Directory Index
+
+English · [简体中文](README.zh-CN.md) · [Español](README.es.md) · [Português](README.pt.md) · [日本語](README.ja.md) · [Deutsch](README.de.md)
+
+**AI can submit your site for you — hand [`SKILL.md`](SKILL.md) to your agent.**
 
 AI tool directories, software directories and launch platforms you can submit a product to, with the submission rules read on each site's own pages: whether there is a free tier, what a paid tier costs, whether a backlink or a social post is required, whether the listing link is dofollow, and whether you need an account.
 
