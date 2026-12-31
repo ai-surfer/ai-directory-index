@@ -23,6 +23,8 @@ Each directory carries `verifiedStatus`:
 
 Treat `unverified` entries as leads only: every fact in them must be confirmed on the official pages in Step 3 before you rely on it, and never report an `unverified` entry's price, link type or review time as confirmed.
 
+An entry can also carry `submissionStatus: "cannot-submit"`: the official pages were read and there is no usable way to submit (the form is closed, the site is paused, the submit URL is gone, or the directory only accepts a different kind of product). `submissionBlock` says which of those it is and `submissionNote` gives the wording read on the page. Do not spend form work on these entries; re-read the page once and only act if a submission route has opened.
+
 ## Step 1 — Collect inputs (from conversation, public website, and dataset)
 
 1. **User requirements** (ask only for what is missing and truly blocks matching):

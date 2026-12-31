@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 1,
-    "checkedAt": "2026-12-30",
+    "checkedAt": "2026-12-31",
     "siteUrl": "https://dir-index.org",
     "skillUrl": "https://dir-index.org/SKILL.md",
     "fieldGuide": {
@@ -20,7 +20,10 @@
       "tiers[].reviewTime / guarantee / refundText": "Human-readable review time, approval guarantee and refund terms.",
       "metrics": "metrics.rank and metrics.traffic are the values traffic.cv showed for the domain on 2026-12-29 (global rank and total visits). null means traffic.cv showed no value for that field. They are third-party estimates and say nothing about the link a directory gives you.",
       "agentDocUrl": "Optional official machine-readable rules or Agent API guide URL (e.g. launch.txt). Fetch and follow its field limits, asset specs, rate limits and draft/API flow, while keeping all human safety gates.",
-      "verifiedAt / evidenceUrls": "Date we last checked rules and the official pages we used as evidence."
+      "verifiedAt / evidenceUrls": "Date we last checked rules and the official pages we used as evidence.",
+      "submissionStatus": "cannot-submit = we read the official pages and there is no usable way to submit (form closed or paused, submit URL gone, or the site only accepts a different kind of product). Absent = a submission route exists.",
+      "submissionBlock": "Why submission is not possible: closed (form closed, site paused, or the submit URL no longer exists) or eligibility (the site only accepts a different kind of product).",
+      "submissionNote": "The conclusion behind submissionStatus, in the wording read on the official page; the same sentence is repeated in caveat."
     },
     "metricsDisclaimer": "metrics.rank and metrics.traffic come from traffic.cv pages fetched on 2026-12-29; null means traffic.cv showed no value for that field. They are third-party estimates, not our own measurements, and they do not describe the link type a directory provides."
   },
@@ -2429,7 +2432,7 @@
           "placement": "Editorial review and publication; permanent directory profile; no featured listing; no customer support",
           "guarantee": null,
           "refundText": null,
-          "notes": "'An AIHuntList badge or text link is required for free submissions'. Free listing link rel not stated."
+          "notes": "'An AIHuntList badge or text link is required for free submissions'. Free listing link rel not stated. Rechecked 2026-12-31: A badge or text link to AIHuntList is required for free submissions."
         },
         {
           "id": "fastpass-listing",
@@ -2504,10 +2507,10 @@
           "url": "https://aihuntlist.com/"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: PageNavigationTimeoutError: page.goto timed out after 25000ms waiting for domcon.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free tier requires a badge or text link; paid tiers start at $16.9.",
       "agentDocUrl": "https://aihuntlist.com/llms.txt",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "id": "startup-stash",
@@ -6214,7 +6217,7 @@
           "placement": "Basic directory listing; dofollow backlink",
           "guarantee": null,
           "refundText": null,
-          "notes": "Page: 'Free' '$0' 'Submit your website for free' — 'Add dofollow backlink to our site in your website Homepage or Footer', 'Domain older than 30 days', 'Review within 7 days'. FAQ: 'published after we verify the badge on your site.'"
+          "notes": "Page: 'Free' '$0' 'Submit your website for free' — 'Add dofollow backlink to our site in your website Homepage or Footer', 'Domain older than 30 days', 'Review within 7 days'. FAQ: 'published after we verify the badge on your site.' Rechecked 2026-12-31: Free submissions require an embedded badge on the submitted site and a domain older than 30 days."
         },
         {
           "id": "standard-listing",
@@ -6263,11 +6266,15 @@
         {
           "label": "Pricing page (official, re-read 2026-12-27)",
           "url": "https://aiboom.tools/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://aiboom.tools/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: error: PageEvaluationTimeoutError: page.evaluate timed out after 15000ms while w.",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free tier requires a badge on the submitted site; a paid one-time listing skips badge verification.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "thedailyworkflow",
@@ -7061,11 +7068,19 @@
         {
           "label": "Pricing page (WebFetch re-read 2026-12-27)",
           "url": "https://toolrain.com/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://toolrain.com/submit"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://toolrain.com/auth/login?callbackUrl=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to a sign-in page; no price or tier information is visible before signing in.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "aiagents",
@@ -7127,12 +7142,16 @@
         {
           "label": "Submit page (WebFetch re-read 2026-12-27)",
           "url": "https://aiagents.org/submit"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://aiagents.org/submit?type=agent"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: PageNavigationTimeoutError: page.goto timed out after 25000ms waiting for domcon.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free listing with human editorial review; an optional $20 one-time Verified mark. A site badge is offered after listing, not required.",
       "agentDocUrl": "https://aiagents.org/llms.txt",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "id": "abacklaunch",
@@ -8160,11 +8179,19 @@
         {
           "label": "Official pricing page (WebFetch re-read 2026-12-27)",
           "url": "https://theonestartup.com/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://theonestartup.com/submit"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://theonestartup.com/auth/login?callbackUrl=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to a sign-in page; no price or tier information is visible before signing in.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "botstest",
@@ -12649,7 +12676,7 @@
           "placement": "Dedicated tool detail page",
           "guarantee": null,
           "refundText": null,
-          "notes": "Re-read /submit 2026-12-27: 'Free Listing (FREE)' — 'Requires a backlink to AIBlog.tools.'; '1 Dofollow link from your tool detail page'; low priority updates. Optional badge at aiblog.tools/badges."
+          "notes": "Re-read /submit 2026-12-27: 'Free Listing (FREE)' — 'Requires a backlink to AIBlog.tools.'; '1 Dofollow link from your tool detail page'; low priority updates. Optional badge at aiblog.tools/badges. Rechecked 2026-12-31: The free listing requires a backlink to AIBlog.tools, verified before publication."
         },
         {
           "id": "featured-listing",
@@ -12684,9 +12711,9 @@
           "url": "https://aiblog.tools/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: retry:Error: page.goto failed: net::ERR_SOCKET_NOT_CONNECTED | Error: page.goto .",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free tier requires a backlink; $10 one-time removes the requirement.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "fridayhunt",
@@ -20183,7 +20210,7 @@
       "domain": "startupranking.com",
       "category": "launch-platform",
       "submitUrl": "https://www.startupranking.com/startup/create",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Scope and non-AI product eligibility unverified",
         "nonAiOk": null
@@ -20271,11 +20298,19 @@
         {
           "label": "SR Premium Profile (official snippet prior: plans from $25/month, do-follow backlink)",
           "url": "https://www.startupranking.com/premium-profile"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://www.startupranking.com/startup/create"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://www.startupranking.com/login"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Creating a startup entry requires an account, and the account can only be created through a social login (Google, Facebook, LinkedIn, X). No price is shown before login.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "openfuture",
@@ -20478,7 +20513,7 @@
       "domain": "awesomeindie.com",
       "category": "launch-platform",
       "submitUrl": "https://awesomeindie.com/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Scope and non-AI product eligibility unverified",
         "nonAiOk": null
@@ -20576,11 +20611,15 @@
         {
           "label": "Awesome Indie vs Uneed (official search snippet 2026-12-27)",
           "url": "https://awesomeindie.com/alternative/uneed"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://awesomeindie.com/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free launch exists but the next free slot is around June 2027; paid tiers start at $9.99. An account is required.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "softwaresuggest",
@@ -22018,7 +22057,7 @@
       "domain": "dokeyai.com",
       "category": "software-directory",
       "submitUrl": "https://dokeyai.com/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "AI tools directory; submit page is titled 'Submit Your AI Tool for Free'.",
         "nonAiOk": null
@@ -22039,7 +22078,7 @@
           "placement": null,
           "guarantee": null,
           "refundText": null,
-          "notes": "Prior official /pricing FAQ snippet: 'Only free submissions require a reciprocal link. Both Fast Track and Submit Pack require no link back to DokeyAI and keep your listing live permanently.' Prior: 'It's totally free if you add a backlink to our website.'"
+          "notes": "Prior official /pricing FAQ snippet: 'Only free submissions require a reciprocal link. Both Fast Track and Submit Pack require no link back to DokeyAI and keep your listing live permanently.' Prior: 'It's totally free if you add a backlink to our website.' Rechecked 2026-12-31: The free pack requires adding a partner link to the submitted site's footer."
         },
         {
           "id": "fast-track",
@@ -22092,11 +22131,15 @@
         {
           "label": "Pricing page zh (official search snippet, prior pass)",
           "url": "https://dokeyai.com/zh/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://dokeyai.com/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: error: PageEvaluationTimeoutError: page.evaluate timed out after 15000ms while w.",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free tier requires a footer link; paid listings from $29.9 remove the backlink requirement.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "aitooltrek",
@@ -23561,7 +23604,7 @@
       "domain": "saaspo.com",
       "category": "software-directory",
       "submitUrl": "https://www.saaspo.com/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Scope and non-AI product eligibility unverified",
         "nonAiOk": null
@@ -23613,11 +23656,15 @@
         {
           "label": "Submit page (WebFetch 429 prior pass)",
           "url": "https://www.saaspo.com/submit"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://saaspo.com/login?next=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to a login page; no price or tier information is visible before signing in.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "dynamite-ai",
@@ -24035,9 +24082,9 @@
           "url": "https://www.startupblink.com/startups/add"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: blocked: HTTP 403 Cloudflare block page on startupblink.com, with both curl and WebFetch",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Adding a company requires a free account ('Please login or create a free account and add your company to the Global Map of Startup Ecosystems.'). No price is shown before login.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "alltheaitools",
@@ -25229,7 +25276,7 @@
       "domain": "gptshunter.com",
       "category": "ai-directory",
       "submitUrl": "https://www.gptshunter.com/submit-gpt",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Custom GPTs on the GPT Store: 'Submit your awesome GPTs to GPT Store'; 'Just submit here with your GPT urls'.",
         "nonAiOk": false
@@ -25277,9 +25324,12 @@
           "url": "https://www.gptshunter.com/promotion"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation did not commit (page stayed on the previous document).",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The directory only accepts GPTs for the GPT Store; a product that is not a GPT cannot be submitted.",
+      "verifiedStatus": "verified",
+      "submissionStatus": "cannot-submit",
+      "submissionBlock": "eligibility",
+      "submissionNote": "The directory only accepts GPTs for the GPT Store; a product that is not a GPT cannot be submitted."
     },
     {
       "id": "findstack",
@@ -27149,12 +27199,16 @@
         {
           "label": "Official llms.txt (WebFetch re-read 2026-12-27)",
           "url": "https://www.every-ai.com/llms.txt"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://every-ai.com/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: PageNavigationTimeoutError: page.goto timed out after 25000ms waiting for domcon.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: A free option is shown, and the submission requires logging in.",
       "agentDocUrl": "https://every-ai.com/llms.txt",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "id": "scrolllaunch",
@@ -28530,7 +28584,7 @@
           "placement": "Permanent listing in the AI Agent Directory; full agent profile page with logo, screenshots and description",
           "guarantee": null,
           "refundText": null,
-          "notes": "Link to your site is nofollow; a backlink to AgentHunter is required; no customer support; publish your product the day you want."
+          "notes": "Link to your site is nofollow; a backlink to AgentHunter is required; no customer support; publish your product the day you want. Rechecked 2026-12-31: A backlink to AgentHunter is required for the free tier; the link back to the submitter is nofollow."
         },
         {
           "id": "listing",
@@ -28581,9 +28635,9 @@
           "url": "https://www.agenthunter.io/pricing"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: error: PageEvaluationTimeoutError: page.evaluate timed out after 15000ms while w.",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free tier exists but requires a backlink to AgentHunter; paid one-time tiers remove it.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "best-ai-tools",
@@ -29717,7 +29771,7 @@
       "domain": "startupslab.site",
       "category": "launch-platform",
       "submitUrl": "https://startupslab.site/submit-product",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Scope and non-AI product eligibility unverified",
         "nonAiOk": null
@@ -29803,11 +29857,15 @@
         {
           "label": "Launch playbook (official snippet 2026-12-27)",
           "url": "https://startupslab.site/launch-playbook"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://startupslab.site/submit-product"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: PageNavigationTimeoutError: page.goto timed out after 25000ms waiting for domcon.",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free launch on the next Monday; paid options ($6 skip the queue, $19 spotlight) add a guaranteed date and a dofollow link.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "aitogrow",
@@ -32966,7 +33024,9 @@
         "text": "Software vendors list products on Software Advice; listing requires pricing info: 'Note that pricing information must be submitted in order for us to list your product on our site.'",
         "nonAiOk": null
       },
-      "login": null,
+      "login": [
+        "account"
+      ],
       "tiers": [
         {
           "id": "free-listing",
@@ -33003,11 +33063,15 @@
         {
           "label": "Official page read 2026-12-29 (browser)",
           "url": "https://www.softwareadvice.com/vendors/"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://www.g2.com/add_product_requests/new"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: blocked: HTTP 403 Cloudflare bot check on every softwareadvice.com URL tried (submitUrl, vendor-listing-faq, homepage), with both curl and WebFetch",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Software Advice has no listing form of its own: 'Get Your Product Listed' leads to a G2 seller account, which must be validated through LinkedIn or a business email. No price is stated on either page.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "saashunt",
@@ -36295,7 +36359,7 @@
           "placement": "Product profile on a B2B product and review site",
           "guarantee": null,
           "refundText": null,
-          "notes": "List-your-product snippet (2026-12-27): 'Creating your account and listing your product is completely free.'"
+          "notes": "List-your-product snippet (2026-12-27): 'Creating your account and listing your product is completely free.' Rechecked 2026-12-31: pricing card '$0 Free forever. Collect authentic customer reviews.'"
         },
         {
           "id": "enhanced",
@@ -36311,7 +36375,7 @@
           "placement": null,
           "guarantee": null,
           "refundText": null,
-          "notes": "List-your-product snippet (2026-12-27): 'Enhanced for $100 per month.' Earlier snippet: 'Enhanced. For marketers and founders looking to build brand authority... $100. per month'."
+          "notes": "List-your-product snippet (2026-12-27): 'Enhanced for $100 per month.' Earlier snippet: 'Enhanced. For marketers and founders looking to build brand authority... $100. per month'. Rechecked 2026-12-31: pricing card '$100 per month, billed monthly.'"
         }
       ],
       "linksOut": {
@@ -36326,7 +36390,7 @@
       },
       "evidenceUrls": [
         {
-          "label": "Official page read 2026-12-29 (browser)",
+          "label": "Official page read 2026-12-29 and 2026-12-31 (browser)",
           "url": "https://solutions.technologyadvice.com/list-your-product/"
         },
         {
@@ -36336,11 +36400,15 @@
         {
           "label": "AI discoverability solutions page (official-domain snippet 2026-12-27)",
           "url": "https://solutions.technologyadvice.com/solutions-overview/ai-discoverability/"
+        },
+        {
+          "label": "Account registration linked from the submit page 2026-12-31",
+          "url": "https://traction.technologyadvice.com/accounts/bff/auth/registerV2"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: blocked: HTTP 403 Cloudflare block page on solutions.technologyadvice.com, with both curl and WebFetch",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: official list-your-product page read (HTTP 200). Pricing cards read '$0 Free forever' and '$100 per month, billed monthly'. The page renders no listing form; 'Get Started' / 'Create Your Account' point to account registration at https://traction.technologyadvice.com/accounts/bff/auth/registerV2. The FAQ answer on account cost is a collapsed accordion and was not in the rendered text.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "directree",
@@ -38894,7 +38962,9 @@
         "text": "AI tools, SaaS products, and online resources",
         "nonAiOk": true
       },
-      "login": null,
+      "login": [
+        "account"
+      ],
       "tiers": [
         {
           "id": "free",
@@ -38975,11 +39045,15 @@
         {
           "label": "Pricing page (official, WebFetch 2026-12-27)",
           "url": "https://superlaunchlist.com/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://superlaunchlist.com/auth/login?callbackUrl=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to sign-in; no price information before login.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "productlaunchify",
@@ -45148,7 +45222,7 @@
       "domain": "saasrow.com",
       "category": "software-directory",
       "submitUrl": "https://saasrow.com/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Scope and non-AI product eligibility unverified",
         "nonAiOk": null
@@ -45162,14 +45236,14 @@
           "priceLabel": "Free",
           "setupFeeUsd": null,
           "billing": "free",
-          "backlinkRequired": null,
+          "backlinkRequired": true,
           "socialPostRequired": null,
           "linkRel": null,
           "reviewTime": null,
           "placement": "Standard directory listing (badge required)",
           "guarantee": null,
           "refundText": null,
-          "notes": "Official snippets 2026-12-27: /submit 'Submit your software for free to the SaaSRow directory: paste your URL, we check it, take a screenshot and write the listing'; homepage 'List Your Software for FREE.'; 'Dofollow backlink, quick approval, and zero cost to start.'; /developers 'If you would rather not carry the badge...' implies badge on free."
+          "notes": "Official snippets 2026-12-27: /submit 'Submit your software for free to the SaaSRow directory: paste your URL, we check it, take a screenshot and write the listing'; homepage 'List Your Software for FREE.'; 'Dofollow backlink, quick approval, and zero cost to start.'; /developers 'If you would rather not carry the badge...' implies badge on free. Rechecked 2026-12-31: The free tier is reviewed only once the submitted site carries the SaaSRow badge, and the listing stays live only while the badge remains (checked daily)."
         },
         {
           "id": "featured",
@@ -45262,11 +45336,15 @@
         {
           "label": "Homepage (official-domain search snippet 2026-12-27)",
           "url": "https://saasrow.com/"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://saasrow.pwa.pit.world/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: curl and WebFetch both intercepted by the office network gateway (office-sec.alibaba-inc.com interstitial / HTTP 403); official page not readable",
-      "verifiedStatus": "unverified"
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free tier requires a badge that must stay on the site; $2 lifetime removes the badge requirement.",
+      "verifiedStatus": "verified"
     },
     {
       "id": "saaslineup",
@@ -51813,10 +51891,10 @@
           "url": "https://aifyles.com/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation did not commit (page stayed on the previous document).",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: 免费且免登录提交；仅收录 AI 相关站点；放置友链可获得 24 小时优先审核（可选）。",
       "id": "aifyles",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "aihub.cn",
@@ -55384,7 +55462,7 @@
           "placement": null,
           "guarantee": null,
           "refundText": null,
-          "notes": "Website badge required (kept visible while listing is active) and Domain Rating above 15; no dofollow link; enters the free queue."
+          "notes": "Website badge required (kept visible while listing is active) and Domain Rating above 15; no dofollow link; enters the free queue. Rechecked 2026-12-31: The free submission requires a website badge."
         },
         {
           "id": "paid-submission",
@@ -55435,10 +55513,10 @@
           "url": "https://aigotools.com/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: PageNavigationTimeoutError: page.goto timed out after 25000ms waiting for domcon.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free tier requires a badge on the submitted site; $9.90 removes the badge requirement and skips the queue.",
       "id": "aigotools",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "aihub.org",
@@ -58900,7 +58978,7 @@
       "name": "Tiny Startups",
       "category": "launch-platform",
       "submitUrl": "https://tinystartups.co/",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Submission scope and non-AI product eligibility unverified",
         "nonAiOk": null
@@ -58954,12 +59032,16 @@
         {
           "label": "Official homepage (official search snippet 2026-12-27; WebFetch 403/fetch failed prior)",
           "url": "http://tinystartups.co/"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://www.tinystartups.com/"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation did not commit (page stayed on the previous document).",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The site offers a free startup listing and paid extras (a £69 deal submission and a from-£199 manual directory submission service).",
       "id": "tinystartups-co",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "viberank.dev",
@@ -61409,11 +61491,11 @@
           "url": "https://agentscouthq.com/sponsor.html"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: error: PageEvaluationTimeoutError: page.evaluate timed out after 15000ms while w.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: A free community listing exists with a 30-day editorial review; paid options are $15 for same-day review and $39/month with fast-track. A badge is offered free after listing, not required.",
       "id": "agentscouthq",
       "agentDocUrl": "https://agentscouthq.com/mcp/connect.html",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "agentskb.com",
@@ -62130,7 +62212,9 @@
         "text": "Submission scope and non-AI product eligibility unverified",
         "nonAiOk": null
       },
-      "login": null,
+      "login": [
+        "account"
+      ],
       "tiers": [
         {
           "id": "basic",
@@ -62195,12 +62279,16 @@
         {
           "label": "Pricing page (WebFetch re-read 2026-12-27)",
           "url": "https://ai-directory.dev/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://ai-directory.dev/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Submission is behind a sign-in; no price or tier information is visible before signing in.",
       "id": "ai-directory",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "ai-findr.com",
@@ -64122,10 +64210,10 @@
           "url": "https://aidirectory.com/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: error: PageEvaluationTimeoutError: page.evaluate timed out after 15000ms while w.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: A free tier exists (nofollow link, standard queue); paid one-time tiers add a dofollow link and faster review.",
       "id": "aidirectory-com",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "aidirectory.games",
@@ -64226,10 +64314,13 @@
           "url": "https://aidirectory.games/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: error: PageEvaluationTimeoutError: page.evaluate timed out after 15000ms while w.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The directory only accepts AI-built browser games; a non-game product cannot be submitted here.",
       "id": "aidirectory-games",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified",
+      "submissionStatus": "cannot-submit",
+      "submissionBlock": "eligibility",
+      "submissionNote": "The directory only accepts AI-built browser games; a non-game product cannot be submitted here."
     },
     {
       "domain": "aidrips.com",
@@ -65208,10 +65299,10 @@
           "url": "https://www.aigreenpages.com/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser: every path (/submit, /, /terms, /pricing) returns the same JavaScript-only app shell with no server-rendered content",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free submission with a free account; $60 buys priority review.",
       "id": "aigreenpages",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "aigregator.com",
@@ -66178,12 +66269,16 @@
         {
           "label": "Submit tool page (WebFetch re-read 2026-12-27)",
           "url": "https://ailab.mobi/submit-ai-tool"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://ailab.mobi/submit-ai-tool/"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: PageNavigationTimeoutError: page.goto timed out after 25000ms waiting for domcon.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free submission, account required (Google or email), with rejection rules for broken, waitlist-only or duplicate pages.",
       "id": "ailab",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "ailaunch.space",
@@ -74314,7 +74409,7 @@
       "name": "ToolTrove (formerly AnyFP)",
       "category": "software-directory",
       "submitUrl": "https://anyfp.com/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Submission scope and non-AI product eligibility unverified",
         "nonAiOk": null
@@ -74356,12 +74451,16 @@
         {
           "label": "Submit page (WebFetch 403 in prior pass)",
           "url": "https://anyfp.com/submit"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://tooltrove.net/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: blocked: office network gateway domain interception (oneagent-filter.alibaba-inc.com / '域名拦截') and 403 Forbidden from WebFetch; no official page could be read",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free listing with human review and a long queue; the badge is optional and only speeds up publication.",
       "id": "anyfp",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "aoyii.com",
@@ -84040,7 +84139,7 @@
       "name": "Daily Pings",
       "category": "software-directory",
       "submitUrl": "https://dailypings.com/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Tools: 'DailyPings is a directory for builders. Makers submit their tools, install our badge on their site, and get listed instantly.'",
         "nonAiOk": null
@@ -84106,12 +84205,20 @@
         {
           "label": "Pricing page (WebFetch fetch failed, 2026-12-27)",
           "url": "https://dailypings.com/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://dailypings.com/submit"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://dailypings.com/sign-in?callbackURL=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: human-verification challenge not passed.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to a sign-in page; no price or tier information is visible before signing in.",
       "id": "dailypings",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "dailytech.ai",
@@ -84451,12 +84558,20 @@
         {
           "label": "Pricing page (WebFetch re-read 2026-12-27)",
           "url": "https://dayslaunch.com/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://dayslaunch.com/submit"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://dayslaunch.com/auth/login?callbackUrl=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to a login page (Google or GitHub); no price information before login.",
       "id": "dayslaunch",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "dbsdirectory.com",
@@ -84620,7 +84735,9 @@
         "text": "Submission scope and non-AI product eligibility unverified",
         "nonAiOk": null
       },
-      "login": null,
+      "login": [
+        "account"
+      ],
       "tiers": [
         {
           "id": "free",
@@ -84711,10 +84828,10 @@
           "url": "https://debutpin.com/login?next=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser: /submit and /pricing return HTTP 429 Vercel Security Checkpoint (JavaScript bot challenge); only the homepage was readable",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to sign-in; no price or tier information is visible before signing in.",
       "id": "debutpin",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "debvy.com",
@@ -85506,14 +85623,14 @@
           "priceLabel": "Free",
           "setupFeeUsd": null,
           "billing": "free",
-          "backlinkRequired": null,
+          "backlinkRequired": true,
           "socialPostRequired": null,
           "linkRel": null,
           "reviewTime": "7-8 weeks",
           "placement": null,
           "guarantee": null,
           "refundText": null,
-          "notes": "2026-12-27 official snippet: 'List for free, or go featured for top placement in your category and priority review.' Prior: 'Free listings.', 'free submissions within 7-8 weeks'. Site badge requirement carried over from prior official snippet."
+          "notes": "2026-12-27 official snippet: 'List for free, or go featured for top placement in your category and priority review.' Prior: 'Free listings.', 'free submissions within 7-8 weeks'. Site badge requirement carried over from prior official snippet. Rechecked 2026-12-31: The free listing requires the 'Featured on DevToolLab' badge on the submitted site and gives a nofollow link; the $49.99 one-time Featured Listing needs no badge. An account is required to submit."
         }
       ],
       "linksOut": {
@@ -85540,10 +85657,10 @@
           "url": "https://devtoollab.com/ai-tools/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser: https://devtoollab.com/ai-tools/submit returns only a JavaScript client shell over HTTP, so the listing terms (free vs featured price, review time,…",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The free listing requires the 'Featured on DevToolLab' badge on the submitted site and gives a nofollow link; the $49.99 one-time Featured Listing needs no badge. An account is required to submit.",
       "id": "devtoollab",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "dicedirectory.com",
@@ -91623,12 +91740,16 @@
         {
           "label": "Pricing page (WebFetch re-read 2026-12-27)",
           "url": "https://findindieapps.com/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://findindieapps.com/auth/login?callbackUrl=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to a login page (Google or GitHub); no price information before login.",
       "id": "findindieapps",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "findlaunchsites.com",
@@ -93595,10 +93716,10 @@
           "url": "https://freeaitools.net/submit/"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: human-verification challenge not passed.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: A free plan is listed next to $29 and $79 plans; every submission passes the same automatic checks with seven hard stops. A later re-read of the page hit a Cloudflare interstitial.",
       "id": "freeaitools-net",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "freebacklink.org",
@@ -95124,7 +95245,7 @@
       "name": "Geekwire",
       "category": "software-directory",
       "submitUrl": "https://www.geekwire.com/submit-startup/",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Startup List: 'submit your company to the GeekWire Startup List', reviewed by staff (earlier snippet: Pacific Northwest); Startup Resources directory: 'If you provide services to startup companies, you can submit your business.'",
         "nonAiOk": null
@@ -95218,12 +95339,19 @@
         {
           "label": "Submit Startup Resource Listing - Standard (official search snippet 2026-12-27)",
           "url": "https://www.geekwire.com/submit-listings-standard/"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://www.geekwire.com/submit-startup/"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The Startup List form is live but only accepts companies headquartered in Washington, Oregon, Idaho or British Columbia, founded less than 15 years ago, privately owned, and no service providers or agencies. Entries are reviewed by a human and the address is verified.",
       "id": "geekwire",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified",
+      "submissionStatus": "cannot-submit",
+      "submissionBlock": "eligibility",
+      "submissionNote": "The Startup List form is live but only accepts companies headquartered in Washington, Oregon, Idaho or British Columbia, founded less than 15 years ago, privately owned, and no service providers or agencies. Entries are reviewed by a human and the address is verified."
     },
     {
       "domain": "genaihub.net",
@@ -95737,7 +95865,9 @@
         "text": "Startups create a 'worm campaign' (only one active campaign per startup); submissions are team-reviewed before publishing. Scope and non-AI eligibility unverified.",
         "nonAiOk": null
       },
-      "login": null,
+      "login": [
+        "account"
+      ],
       "tiers": [
         {
           "id": "free-campaign",
@@ -95784,10 +95914,10 @@
           "url": "https://www.getworm.com/faq/startup"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Submitting a startup requires creating a startup account.",
       "id": "getworm",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "ghetosearch.com",
@@ -96394,10 +96524,10 @@
           "url": "https://www.goodfirms.co/goodfirms-pro"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: blocked: HTTP 403 Cloudflare challenge on every goodfirms.co URL tried, with both curl and WebFetch",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free tier is $0 forever with a 23% acceptance rate and a four-step research verification; PRO is $49 per month billed annually at $588 per year and Sponsors pricing is on request. The form asks for organisation type Services or Software.",
       "id": "goodfirms",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "goodlistai.com",
@@ -97716,12 +97846,19 @@
         {
           "label": "Homepage HTML/FAQ (fetched earlier)",
           "url": "https://www.hiaitools.com/"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://hiaitools.com/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: blocked or error page: Deployment Paused.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The site serves a 'Deployment Paused' page with no content and no submission form, so nothing can be submitted.",
       "id": "hiaitools",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified",
+      "submissionStatus": "cannot-submit",
+      "submissionBlock": "closed",
+      "submissionNote": "The site serves a 'Deployment Paused' page with no content and no submission form, so nothing can be submitted."
     },
     {
       "domain": "hicyou.com",
@@ -99574,11 +99711,11 @@
           "url": "https://indexflow.tech/llms.txt"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: site down: HTTP 402 with x-vercel-error: DEPLOYMENT_DISABLED on every path (submit, home, directory, llms.txt)",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free public listing with review; an account is required.",
       "id": "indexflow",
       "agentDocUrl": "https://indexflow.tech/llms.txt",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "indexo.dev",
@@ -104637,12 +104774,16 @@
         {
           "label": "Pricing page (WebFetch re-read 2026-12-27)",
           "url": "https://launchleague.xyz/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://launchleague.xyz/sign-in?redirectTo=%2Fsubmit-product"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: official page read but no submission conclusion found.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free to launch, but a Google account is required and the product enters a weekly voting game.",
       "id": "launchleague",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "launchlog.ai",
@@ -105846,12 +105987,15 @@
       "name": "Launchsoar",
       "category": "launch-platform",
       "submitUrl": "https://launchsoar.com/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Submission scope and non-AI product eligibility unverified",
         "nonAiOk": null
       },
-      "login": null,
+      "login": [
+        "Google",
+        "GitHub"
+      ],
       "tiers": [
         {
           "id": "free-submission",
@@ -105920,12 +106064,16 @@
         {
           "label": "About page (official search snippet, prior pass)",
           "url": "https://launchsoar.com/about"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://launchsoar.com/auth/login?callbackUrl=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to a login page (Google or GitHub); no price information before login.",
       "id": "launchsoar",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "launchstreak.dev",
@@ -109001,12 +109149,15 @@
       "name": "Makerhunt",
       "category": "launch-platform",
       "submitUrl": "https://www.makerhunt.space/projects/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Submission scope and non-AI product eligibility unverified",
         "nonAiOk": null
       },
-      "login": null,
+      "login": [
+        "Google",
+        "email"
+      ],
       "tiers": [
         {
           "id": "free",
@@ -109087,13 +109238,17 @@
         {
           "label": "Blog (official search snippet 2026-12-27; mentions €29/mo sponsor rails)",
           "url": "https://www.makerhunt.space/blog"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://www.makerhunt.space/auth?from=%2Fprojects%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Submitting a project requires signing in with Google or an email link.",
       "id": "makerhunt-space",
       "agentDocUrl": "https://www.makerhunt.space/llms-submit.txt",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "makerlaunch.deals",
@@ -109830,7 +109985,7 @@
       "name": "MaxiBestOf",
       "category": "software-directory",
       "submitUrl": "https://maxibestof.one/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Submission scope and non-AI product eligibility unverified",
         "nonAiOk": null
@@ -109890,17 +110045,17 @@
           "url": "https://maxibestof.one/legals"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Submission costs $9 plus tax one-time and is non-refundable with no acceptance guarantee; submissions are free only for paid MaxiBestOf members. An account is required.",
       "id": "maxibestof",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "mcp-marketplace.io",
       "name": "MCP Marketplace",
       "category": "ai-directory",
       "submitUrl": "https://mcp-marketplace.io/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "MCP server creators: 'Fill out the listing form with your server's details, set your pricing (free or paid), and submit. Our security scan runs instantly.'",
         "nonAiOk": null
@@ -109948,12 +110103,19 @@
         {
           "label": "Submit page (WebFetch 403 again 2026-12-27 on www)",
           "url": "https://mcp-marketplace.io/submit"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://mcp-marketplace.io/login?next=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: blocked: the apex mcp-marketplace.io times out on every URL tried (curl HTTP 000) and www.mcp-marketplace.io is intercepted by the local network gateway (HTTP 307 to…",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The marketplace lists MCP servers and requires an account; a product that is not an MCP server cannot be submitted.",
       "id": "mcp-marketplace",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified",
+      "submissionStatus": "cannot-submit",
+      "submissionBlock": "eligibility",
+      "submissionNote": "The marketplace lists MCP servers and requires an account; a product that is not an MCP server cannot be submitted."
     },
     {
       "domain": "mcp.pub",
@@ -113552,7 +113714,7 @@
       "name": "Navfolders",
       "category": "software-directory",
       "submitUrl": "https://navfolders.com/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Submission scope and non-AI product eligibility unverified",
         "nonAiOk": null
@@ -113609,12 +113771,16 @@
         {
           "label": "Pricing page (WebFetch 403; official-domain search snippet 2026-12-27)",
           "url": "https://navfolders.com/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://navfolders.com/auth/login?callbackUrl=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to a login page; no price information before login.",
       "id": "navfolders",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "navgood.com",
@@ -113676,7 +113842,7 @@
       "name": "Navifyai",
       "category": "software-directory",
       "submitUrl": "https://navifyai.com/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Submit your AI tool to NavifyAI.com: a $29 one-time paid listing goes live right after payment; a free listing with a badge backlink is published in about 3 ...",
         "nonAiOk": false
@@ -113697,7 +113863,7 @@
           "placement": null,
           "guarantee": null,
           "refundText": null,
-          "notes": "Fresh 2026-12-27 /submit snippet: 'a free listing with a badge backlink is published in about 3 ...' (publish timeline truncated in snippet)."
+          "notes": "Fresh 2026-12-27 /submit snippet: 'a free listing with a badge backlink is published in about 3 ...' (publish timeline truncated in snippet). Rechecked 2026-12-31: The free listing requires a NavifyAI badge on the submitted site's homepage, re-checked before publishing."
         },
         {
           "id": "paid",
@@ -113732,10 +113898,10 @@
           "url": "https://navifyai.com/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: human-verification challenge not passed.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free listing requires a homepage badge and joins a queue of about 3 months; $29 one-time publishes immediately with no backlink. Sign-in is required either way.",
       "id": "navifyai",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "navly.org",
@@ -114840,7 +115006,7 @@
       "name": "Nosignuptools",
       "category": "software-directory",
       "submitUrl": "https://nosignuptools.com/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "We welcome submissions from tool creators. We only accept tools that are completely free; submitted tools must require no signup or login.",
         "nonAiOk": null
@@ -114884,10 +115050,13 @@
           "url": "https://nosignuptools.com/"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: site is down: HTTP 402 with a Vercel 'Deployment Paused' page on every URL",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The site serves a 'Deployment Paused' page with no content and no submission form, so nothing can be submitted.",
       "id": "nosignuptools",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified",
+      "submissionStatus": "cannot-submit",
+      "submissionBlock": "closed",
+      "submissionNote": "The site serves a 'Deployment Paused' page with no content and no submission form, so nothing can be submitted."
     },
     {
       "domain": "novatools.ai",
@@ -117913,10 +118082,10 @@
           "url": "https://prkatalog.info/submit-site"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free listing for English or Polish websites; signing in is required to submit.",
       "id": "prkatalog",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "probusinessdirectory.com",
@@ -121214,7 +121383,7 @@
       "name": "Revops",
       "category": "software-directory",
       "submitUrl": "https://revops.tools/submit-tool/",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "RevOps/sales software directory: \"Submit or update your tool\"; editors write listings from your public website and the details you send.",
         "nonAiOk": null
@@ -121258,10 +121427,10 @@
           "url": "https://www.revops.tools/submit-tool/"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: blocked: every official page (submit, home, sitemap, /tools/, /about/) returns HTTP 403 behind a Cloudflare bot challenge; no browser allowed in this task",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Listings are free and reviewed by a person; the submit form is available with a log-in option.",
       "id": "revops",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "right-ai.com",
@@ -124026,10 +124195,13 @@
           "url": "https://saaswall.co/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit URL returns a 404 page, so there is no submission entry at the address the dataset records.",
       "id": "saaswall",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified",
+      "submissionStatus": "cannot-submit",
+      "submissionBlock": "closed",
+      "submissionNote": "The submit URL returns a 404 page, so there is no submission entry at the address the dataset records."
     },
     {
       "domain": "saaswheel.com",
@@ -129197,10 +129369,10 @@
           "url": "https://springwise.com/pricing/"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: blocked: every official URL (submit-an-innovation, pricing, homepage) returned an HTTP 403 Cloudflare 'Attention Required!' interstitial to curl and HTTP 403 to WebFetch.…",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Submission is free; a free account registration is required.",
       "id": "springwise",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "stack-match.io",
@@ -131628,7 +131800,7 @@
       "name": "Stremit",
       "category": "software-directory",
       "submitUrl": "https://stremit.io/submit-tool",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Get your AI tool in front of 50000+ monthly builders.",
         "nonAiOk": false
@@ -131720,10 +131892,10 @@
           "url": "https://stremit.io/"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: human-verification challenge not passed.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: A $0 tier is listed alongside paid options ($9 one-time, $99, $20 per month). The page mixes English and Chinese; the free tier's conditions were not spelled out in the rendered text.",
       "id": "stremit",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "stunlist.com",
@@ -132419,10 +132591,13 @@
           "url": "https://skills.suedeai.ai/directory/submit/"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation did not commit (page stayed on the previous document).",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The directory lists agent skills submitted through a GitHub listing form and requires a repository; a product without an agent-skill repository cannot be submitted.",
       "id": "suedeai",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified",
+      "submissionStatus": "cannot-submit",
+      "submissionBlock": "eligibility",
+      "submissionNote": "The directory lists agent skills submitted through a GitHub listing form and requires a repository; a product without an agent-skill repository cannot be submitted."
     },
     {
       "domain": "suitedforit.com",
@@ -133107,12 +133282,16 @@
         {
           "label": "Submit page (redirects to sign-in)",
           "url": "https://superlaunchai.com/submit"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://superlaunchai.com/auth/login?callbackUrl=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to sign-in; no price information before login.",
       "id": "superlaunchai",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "supertools.therundown.ai",
@@ -133898,12 +134077,16 @@
         {
           "label": "Submit page (redirects to login)",
           "url": "https://tap4ai.org/submit"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://tap4ai.org/login?next=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to a login page with Google sign-in; no price information before login.",
       "id": "tap4ai",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "tasktools.ai",
@@ -134150,7 +134333,7 @@
         }
       ],
       "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser",
+      "caveat": "Not verified 2026-12-31: the official get-listed page was read (Cloudflare verification passed) but renders no self-serve submission form and no pricing; it addresses agencies ('Please enter the name of your agency'). The free-listing terms stay snippet-only.",
       "id": "techbehemoths",
       "verifiedStatus": "unverified"
     },
@@ -137232,10 +137415,13 @@
           "url": "https://thingtesting.com/brand-signup"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: blocked: HTTP 403 Cloudflare challenge on every thingtesting.com URL tried, with both curl and WebFetch",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit form is free but the site states: 'For a brand to be included, it must sell a physical product and have its own website.'",
       "id": "thingtesting",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified",
+      "submissionStatus": "cannot-submit",
+      "submissionBlock": "eligibility",
+      "submissionNote": "The submit form is free but the site states: 'For a brand to be included, it must sell a physical product and have its own website.'"
     },
     {
       "domain": "thistool.com",
@@ -140926,7 +141112,7 @@
       "name": "Tools Ai",
       "category": "ai-directory",
       "submitUrl": "https://toolsaiapp.com/submit-your-ai-tool/",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Ensure your tool is AI-powered; provide accurate information, high-quality screenshots and a clear description.",
         "nonAiOk": false
@@ -140992,10 +141178,10 @@
           "url": "https://toolsaiapp.com/submit-your-ai-tool/"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: PageNavigationTimeoutError: page.goto timed out after 25000ms waiting for domcon.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free listing with a dofollow backlink; an account is required.",
       "id": "toolsaiapp",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "toolsalad.com",
@@ -141628,7 +141814,7 @@
           "placement": "Listing in reviewed directory with its own dashboard",
           "guarantee": null,
           "refundText": null,
-          "notes": "No fee and no paid placement. Badge ('Featured on Tools Network' link to your listing) must be added to your site; listing comes down if badge stays missing 7 days later."
+          "notes": "No fee and no paid placement. Badge ('Featured on Tools Network' link to your listing) must be added to your site; listing comes down if badge stays missing 7 days later. Rechecked 2026-12-31: Your badge publishes it. Put the badge on your site, we verify it, and the listing goes live."
         }
       ],
       "linksOut": {
@@ -141647,17 +141833,17 @@
           "url": "https://toolsnetwork.co/submit/"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: PageNavigationTimeoutError: page.goto timed out after 25000ms waiting for domcon.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Listing is free only once the directory's badge is placed on the submitted site and verified.",
       "id": "toolsnetwork",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "toolso.ai",
       "name": "Toolso",
       "category": "ai-directory",
       "submitUrl": "https://toolso.ai/submit",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "AI tools ('Submit Your AI Tool for Free or Promote It'); free listing requires a verifiable brand link on the public product homepage.",
         "nonAiOk": false
@@ -141678,7 +141864,7 @@
           "placement": "Free AI tool listing",
           "guarantee": null,
           "refundText": null,
-          "notes": "Pricing snippet: 'Free AI Tool Submission.' Terms mention the required backlink for the Free (Backlink) Channel. Free listing also needs a verifiable brand link on the public product homepage (prior pass)."
+          "notes": "Pricing snippet: 'Free AI Tool Submission.' Terms mention the required backlink for the Free (Backlink) Channel. Free listing also needs a verifiable brand link on the public product homepage (prior pass). Rechecked 2026-12-31: The free listing requires a verified brand link on the submitted site's homepage."
         },
         {
           "id": "featured-listing",
@@ -141725,10 +141911,10 @@
           "url": "https://toolso.ai/terms"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: error: PageEvaluationTimeoutError: page.evaluate timed out after 15000ms while w.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Free tier requires a homepage brand link; the $29.90 featured listing needs no backlink.",
       "id": "toolso",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "toolsrankai.com",
@@ -142519,7 +142705,9 @@
         "text": "Submission scope and non-AI product eligibility unverified",
         "nonAiOk": null
       },
-      "login": null,
+      "login": [
+        "account"
+      ],
       "tiers": [
         {
           "id": "free",
@@ -142584,12 +142772,16 @@
         {
           "label": "Pricing page (re-read 2026-12-27; nav links /submit)",
           "url": "https://www.topsaasdirectories.com/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://www.topsaasdirectories.com/auth/login?callbackUrl=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to a login page; no price information before login.",
       "id": "topsaasdirectories",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "toptool.app",
@@ -144367,7 +144559,7 @@
       "name": "Ukinternetdirectory",
       "category": "software-directory",
       "submitUrl": "https://www.ukinternetdirectory.net/submit.php",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "'Your site must be up and running before you submit it and no part of the site should be UNDER CONSTRUCTION.' General UK business web directory: 'you can list and submit your website in the category to which your business belongs to.'",
         "nonAiOk": true
@@ -144423,10 +144615,10 @@
           "url": "https://www.ukinternetdirectory.net/submit.php"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: navigation failed: PageNavigationTimeoutError: page.goto timed out after 25000ms waiting for domcon.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Regular links are free with a 4-5 month review; a reciprocal link shortens review and a featured link costs $7.97 per year.",
       "id": "ukinternetdirectory",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "unique-listing.com",
@@ -147782,13 +147974,17 @@
         {
           "label": "Pricing page (WebFetch re-read 2026-12-27)",
           "url": "https://wonderlaunch.app/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://wonderlaunch.app/signin?next=%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Launching requires signing in; no price information before login.",
       "id": "wonderlaunch",
       "agentDocUrl": "https://wonderlaunch.app/llms-full.txt",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "worktoolmap.com",
@@ -148256,12 +148452,20 @@
         {
           "label": "Pricing page (WebFetch re-read 2026-12-27)",
           "url": "https://youraihunt.com/pricing"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://youraihunt.com/ai-tools/submit"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://youraihunt.com/sign-in?redirect=/ai-tools/submit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to a sign-in page; no price or tier information is visible before signing in.",
       "id": "youraihunt",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "yourfirst.app",
@@ -148273,7 +148477,9 @@
         "text": "Submission scope and non-AI product eligibility unverified",
         "nonAiOk": null
       },
-      "login": null,
+      "login": [
+        "Google"
+      ],
       "tiers": [
         {
           "id": "free-listing",
@@ -148310,12 +148516,16 @@
         {
           "label": "Submit page (prior WebFetch read 2026-12-27; JS shell)",
           "url": "https://yourfirst.app/projects/submit"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://yourfirst.app/sign-in?redirect=%2Fprojects%2Fsubmit"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit page redirects to a Google sign-in; no price information before login.",
       "id": "yourfirst",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "youtools.ai",
@@ -148522,7 +148732,7 @@
       "name": "Zekai",
       "category": "software-directory",
       "submitUrl": "https://zekaiwork.com/submit/",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Claim and verify your AI tool on Zekai.",
         "nonAiOk": null
@@ -148604,12 +148814,16 @@
         {
           "label": "Homepage (official-domain search snippet prior pass: '$49 once until Dec 31')",
           "url": "https://zekaiwork.com/"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://zekaiwork.com/submit/"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: A free place exists but is capped (10 free places last month against 183 applicants); the full review page costs $49 until 31 December 2026 and $99 afterwards.",
       "id": "zekaiwork",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "zhijian100.cn",
@@ -152203,12 +152417,19 @@
         {
           "label": "Submit your App form (Community App Submission; prior pass)",
           "url": "https://f.make.com/submit-your-app"
+        },
+        {
+          "label": "Submit page read 2026-12-31",
+          "url": "https://www.make.com/become-a-partner?type=technology"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-29: page readable but too little content to conclude.",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: The submit-your-app form is closed ('This form is now closed. The form can't receive new submissions at this moment.'). The only live route is the Technology Partner Program, which is free but requires a published, reviewed Make connector app and a signed partner agreement, so it is not a listing submission.",
       "id": "make",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified",
+      "submissionStatus": "cannot-submit",
+      "submissionBlock": "closed",
+      "submissionNote": "The submit-your-app form is closed ('This form is now closed. The form can't receive new submissions at this moment.'). The only live route is the Technology Partner Program, which is free but requires a published, reviewed Make connector app and a signed partner agreement, so it is not a listing submission."
     },
     {
       "domain": "nationdirectory.info",
@@ -152605,7 +152826,7 @@
       "name": "Submissions Web Directory",
       "category": "software-directory",
       "submitUrl": "https://www.submissionwebdirectory.com/submit.php",
-      "verification": "snippet-only",
+      "verification": "official-pages",
       "eligibility": {
         "text": "Submission scope and non-AI product eligibility unverified",
         "nonAiOk": null
@@ -152661,10 +152882,10 @@
           "url": "https://www.submissionwebdirectory.com/submit.php"
         }
       ],
-      "verifiedAt": "2026-12-29",
-      "caveat": "Not verified 2026-12-30: needs-browser",
+      "verifiedAt": "2026-12-31",
+      "caveat": "Rechecked 2026-12-31: Regular links are free and featured links cost $6.49 per year; an account is required.",
       "id": "submissionwebdirectory",
-      "verifiedStatus": "unverified"
+      "verifiedStatus": "verified"
     },
     {
       "domain": "tensorblock.co",
