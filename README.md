@@ -1231,6 +1231,7 @@ A tag appears only when the official pages state that rule. A missing tag means 
 - [SaaSHammer](https://saashammer.net/submit) - Software directory · free tier · dofollow · login: account · non-AI accepted — [details](https://dir-index.org/directories/saashammer/)
 - [Saashelf](https://saashelf.com/submit) - Software directory · free tier · no backlink · no login · non-AI accepted — [details](https://dir-index.org/directories/saashelf/)
 - [SaaSHub](https://www.saashub.com/services/submit) - Software directory · free tier · non-AI accepted — [details](https://dir-index.org/directories/saashub/)
+- [AffiliList](https://www.affililist.com/submit) · Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 - [SaasHunt](https://saashunt.best/projects/submit) - Launch platform · free tier · backlink required · dofollow — [details](https://dir-index.org/directories/saashunt/)
 - [SaaSHunt](https://saashunt.net/) - Software directory · from $19 one-time · dofollow · non-AI accepted — [details](https://dir-index.org/directories/saashunt-net/)
 - [SaaSLaunch.ai](https://saaslaunch.ai/submit) - AI directory · free tier · backlink required · login: account · non-AI accepted — [details](https://dir-index.org/directories/saaslaunch/)
